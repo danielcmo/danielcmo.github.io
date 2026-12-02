@@ -76,6 +76,14 @@
     @media (prefers-reduced-motion: reduce) {
       .nav-menu, .nav-toggle svg { transition: none; }
     }
+    /* ---------- Publication list: type tag and DOI link ---------- */
+    .paper-type {
+      display: inline-block; margin-right: 8px; padding: 1px 8px;
+      font-size: .72em; font-weight: 600; letter-spacing: .05em; text-transform: uppercase;
+      border: 1px solid currentColor; border-radius: 999px; opacity: .7; vertical-align: 1px;
+    }
+    .paper-doi { white-space: nowrap; }
+    .paper-doi .icon { width: 12px; height: 12px; vertical-align: -1px; }
   </style>
 </head>
 <body>
@@ -127,7 +135,7 @@
     <section class="page-intro">
       <div class="kicker"><span></span> PAPERS / JOURNALS / CONFERENCES</div>
       <h1>Publications</h1>
-      <p>Selected papers and a chronological list of recent publications. For a real-time updated list, please visit my <a href="https://dblp.org/pid/68/7553-1.html" target="_blank" rel="noreferrer">DBLP profile</a> — this page is updated less frequently :)</p>
+      <p>Selected papers and a chronological list of recent publications. For a complete, real-time updated list, please visit my <a href="https://lattes.cnpq.br/0743793296062293" target="_blank" rel="noreferrer">Lattes CV</a> or my <a href="https://dblp.org/pid/68/7553-1.html" target="_blank" rel="noreferrer">DBLP profile</a> — this page is updated less frequently :)</p>
     </section>
     <section class="section tinted">
       <div class="section-heading">
@@ -141,11 +149,11 @@
           <img class="publication-cover" src="arquivos/general.png" alt="" loading="lazy">
           <div class="publication-preview-content">
             <div class="kicker">2026</div>
-            <h3>Have We Seen these Data Before? A GRASP-based Execution Strategy for Cloud-based Workflows with Memoization</h3>
-            <p>Rodrigo A. P. Silva, Gaëtan Heisieck, Esther Pacitti, Patrick Valduriez, Yuri Frota, <b>Daniel de Oliveira</b></p>
+            <h3>Have I Seen these Data Before? A GRASP-based Scheduling Strategy for Workflows on Clouds with Memoization</h3>
+            <p>Rodrigo A. P. Silva, Gaëtan Heidsieck, Esther Pacitti, Patrick Valduriez, Yuri Frota, <b>Daniel de Oliveira</b></p>
             <p><i>Concurrency and Computation: Practice and Experience</i></p>
             <div class="avatar-stack"><img src="arquivos/Rodrigo.jpeg" alt="" loading="lazy"><img src="arquivos/Gaetan.jpeg" alt="" loading="lazy"><img src="arquivos/Yuri.jpeg" alt="" loading="lazy"><img src="arquivos/Esther.jpeg" alt="" loading="lazy"><img src="arquivos/Patrick.jpeg" alt="" loading="lazy"><img src="arquivos/Daniel.jpeg" alt="" loading="lazy"></div>
-            <span class="publication-read disabled">Link coming soon</span>
+            <a class="publication-read" href="https://doi.org/10.1002/cpe.70672" target="_blank" rel="noreferrer">Read paper <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
           </div>
         </article>
         <article class="publication-preview">
@@ -167,7 +175,7 @@
             <p>Camila Lopes, Wesley Ferreira, Rafael Ferreira da Silva, Julia Gschwend, Luiz Nicolaci, Marta Mattoso, Aline Paes, <b>Daniel de Oliveira</b></p>
             <p><i>XXVI Brazilian Symposium on High Performance Computing Systems</i></p>
             <div class="avatar-stack"><img src="arquivos/CamilaLopes.jpeg" alt="" loading="lazy"><img src="arquivos/1729136299931.jpeg" alt="" loading="lazy"><img src="arquivos/Rafael.jpeg" alt="" loading="lazy"><img src="arquivos/Marta.jpeg" alt="" loading="lazy"><img src="arquivos/Julia.jpeg" alt="" loading="lazy"><img src="arquivos/Nicolaci.jpeg" alt="" loading="lazy"><img src="arquivos/Aline.jpeg" alt="" loading="lazy"><img src="arquivos/Daniel.jpeg" alt="" loading="lazy"></div>
-            <a class="publication-read" href="https://sscad2025.ufms.br/" target="_blank" rel="noreferrer">Read paper <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+            <a class="publication-read" href="https://doi.org/10.5753/sscad.2025.16731" target="_blank" rel="noreferrer">Read paper <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
           </div>
         </article>
         <article class="publication-preview">
@@ -178,7 +186,7 @@
             <p>Wesley Ferreira, Liliane Kunstmann, Yuri Frota, Luan Teylo, <b>Daniel de Oliveira</b></p>
             <p><i>XXVI Brazilian Symposium on High Performance Computing Systems</i></p>
             <div class="avatar-stack"><img src="arquivos/1729136299931.jpeg" alt="" loading="lazy"><img src="arquivos/Liliane.jpeg" alt="" loading="lazy"><img src="arquivos/Yuri.jpeg" alt="" loading="lazy"><img src="arquivos/luan.png" alt="" loading="lazy"><img src="arquivos/Daniel.jpeg" alt="" loading="lazy"></div>
-            <a class="publication-read" href="https://sscad2025.ufms.br/" target="_blank" rel="noreferrer">Read paper <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+            <a class="publication-read" href="https://doi.org/10.5753/sscad.2025.16730" target="_blank" rel="noreferrer">Read paper <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
           </div>
         </article>
         <article class="publication-preview">
@@ -198,9 +206,9 @@
             <div class="kicker">2025</div>
             <h3>Provenance-based Data Analysis in Block-based Programming for Application Development</h3>
             <p>Naira Arruda, Simone Martins, <b>Daniel de Oliveira</b></p>
-            <p><i>Informatics In Education (Accepted)</i></p>
+            <p><i>Informatics in Education</i></p>
             <div class="avatar-stack"><img src="arquivos/Naira.jpeg" alt="" loading="lazy"><img src="arquivos/simone.png" alt="" loading="lazy"><img src="arquivos/Daniel.jpeg" alt="" loading="lazy"></div>
-            <a class="publication-read" href="https://infedu.vu.lt/journal/INFEDU" target="_blank" rel="noreferrer">Read paper <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+            <a class="publication-read" href="https://doi.org/10.15388/infedu.2025.21" target="_blank" rel="noreferrer">Read paper <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
           </div>
         </article>
         <article class="publication-preview">
@@ -277,7 +285,7 @@
             <p>Lyncoln S. de Oliveira, Gustavo Moreira, Fabio Miranda, Marcos Lage, <b>Daniel de Oliveira</b></p>
             <p><i>Brazilian Symposium on Databases</i></p>
             <div class="avatar-stack"><img src="arquivos/Lyncoln.jpeg" alt="" loading="lazy"><img src="arquivos/FabioMiranda.jpeg" alt="" loading="lazy"><img src="arquivos/MarcosLage.jpeg" alt="" loading="lazy"><img src="arquivos/Daniel.jpeg" alt="" loading="lazy"></div>
-            <span class="publication-read disabled">Link coming soon</span>
+            <a class="publication-read" href="https://doi.org/10.5753/sbbd.2025.247765" target="_blank" rel="noreferrer">Read paper <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
           </div>
         </article>
         <article class="publication-preview">
@@ -328,7 +336,7 @@
           <img class="publication-cover" src="arquivos/prowis.png" alt="" loading="lazy">
           <div class="publication-preview-content">
             <div class="kicker">2024</div>
-            <h3>PROWIS: A visual approach for building, managing, and analyzing weather simulation ensembles in runtime</h3>
+            <h3>PROWIS: A Visual Approach for Building, Managing, and Analyzing Weather Simulation Ensembles at Runtime</h3>
             <p>Carolina Souza, Suzanna Bonnet, <b>Daniel de Oliveira</b>, Marcio Cataldi, Fabio Miranda, Marcos Lage</p>
             <p><i>IEEE Transactions on Visualization and Computer Graphics</i></p>
             <div class="avatar-stack"><img src="arquivos/Carol.jpeg" alt="" loading="lazy"><img src="arquivos/Daniel.jpeg" alt="" loading="lazy"><img src="arquivos/MarcosLage.jpeg" alt="" loading="lazy"><img src="arquivos/FabioMiranda.jpeg" alt="" loading="lazy"></div>
@@ -372,11 +380,11 @@
           <img class="publication-cover" src="arquivos/anomaly.png" alt="" loading="lazy">
           <div class="publication-preview-content">
             <div class="kicker">2023</div>
-            <h3>AIS-based maritime anomaly traffic detection</h3>
-            <p>Claudio Ribeiro, Alines Paes, <b>Daniel de Oliveira</b></p>
+            <h3>AIS-based maritime anomaly traffic detection: A review</h3>
+            <p>Claudio Ribeiro, Aline Paes, <b>Daniel de Oliveira</b></p>
             <p><i>Expert Systems with Applications</i></p>
             <div class="avatar-stack"><img src="arquivos/ClaudioRibeiro.jpeg" alt="" loading="lazy"><img src="arquivos/Aline.jpeg" alt="" loading="lazy"><img src="arquivos/Daniel.jpeg" alt="" loading="lazy"></div>
-            <a class="publication-read" href="linkinghub.elsevier.com/retrieve/pii/S0957417423010631" target="_blank" rel="noreferrer">Read paper <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+            <a class="publication-read" href="https://doi.org/10.1016/j.eswa.2023.120561" target="_blank" rel="noreferrer">Read paper <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
           </div>
         </article>
         <article class="publication-preview">
@@ -395,7 +403,7 @@
           <div class="publication-preview-content">
             <div class="kicker">2020</div>
             <h3>Distributed Caching of Scientific Workflows in Multisite Cloud</h3>
-            <p>Gaëtan Heisieck, <b>Daniel de Oliveira</b>, Christophe Pradal, Francois Tardieu, Esther Pacitti, Patrick Valduriez</p>
+            <p>Gaëtan Heidsieck, <b>Daniel de Oliveira</b>, Christophe Pradal, Francois Tardieu, Esther Pacitti, Patrick Valduriez</p>
             <p><i>International Conference on Database and Expert Systems Applications (DEXA)</i></p>
             <div class="avatar-stack"><img src="arquivos/Gaetan.jpeg" alt="" loading="lazy"><img src="arquivos/Daniel.jpeg" alt="" loading="lazy"><img src="arquivos/Pradal.jpeg" alt="" loading="lazy"><img src="arquivos/Tardieu.jpeg" alt="" loading="lazy"><img src="arquivos/Esther.jpeg" alt="" loading="lazy"><img src="arquivos/Patrick.jpeg" alt="" loading="lazy"></div>
             <a class="publication-read" href="https://link.springer.com/chapter/10.1007/978-3-030-59051-2_4" target="_blank" rel="noreferrer">Read paper <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
@@ -432,354 +440,906 @@
           <h2>All publications</h2>
         </div>
       </div>
-      <div class="year-filter" role="group" aria-label="Filter by year"><button type="button" class="active" data-year="all">All</button><button type="button" data-year="2025">2025</button><button type="button" data-year="2024">2024</button><button type="button" data-year="2023">2023</button></div>
+      <div class="year-filter" role="group" aria-label="Filter by year"><button type="button" class="active" data-year="all">All</button><button type="button" data-year="2026">2026</button><button type="button" data-year="2025">2025</button><button type="button" data-year="2024">2024</button><button type="button" data-year="2023">2023</button></div>
       <ol class="papers-list" id="papers-list">
-        <li class="paper-entry" data-year="2025">
-          <span class="paper-year">2025</span>
+        <li class="paper-entry" data-year="2026" data-type="journal">
+          <span class="paper-year">2026</span>
           <div>
-            <h3>Optimizing Resource Estimation for Scientific Workflows in HPC Environments: A Layered-Bucket Heuristic Approach</h3>
-            <p class="paper-authors">Luis C. R. Alvarenga, Yuri Frota, <b>Daniel de Oliveira</b>, Rafaelli Coutinho</p>
-            <p class="paper-venue">Concurr. Comput. Pract. Exp. 37(4-5) (2025)</p>
+            <h3>A Greedy Constructive Heuristic for Executing Cloud-Based Workflows with Data Confidentiality Restrictions</h3>
+            <p class="paper-authors">R. A. P. Silva, W. Ferreira, Esther Pacitti, Y. Frota, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Journal</span>SN Computer Science, v. 7, p. 1-29, 2026 · <a class="paper-doi" href="https://doi.org/10.1007/s42979-025-04582-1" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
           </div>
         </li>
-        <li class="paper-entry" data-year="2025">
-          <span class="paper-year">2025</span>
+        <li class="paper-entry" data-year="2026" data-type="journal">
+          <span class="paper-year">2026</span>
           <div>
-            <h3>PATSA-BIL: Pipeline for automated texture and structure analysis of borehole image logs</h3>
-            <p class="paper-authors">André M. Souza, Matheus A. Cruz, Paola M. C. Braga, Rodrigo B. Piva, Rodrigo A. C. Dias, Paulo R. Siqueira, Willian A. Trevizan, Candida M. de Jesus, Camilla Bazzarella, Rodrigo Salvador Monteiro, Flávia Cristina Bernardini, Leandro A. F. Fernandes, Elaine P. M. de Sousa, <b>Daniel de Oliveira</b>, Marcos Bedo</p>
-            <p class="paper-venue">Expert Syst. Appl. 278: 127345 (2025)</p>
+            <h3>Have I Seen these Data Before? A GRASP-based Scheduling Strategy for Workflows on Clouds with Memoization</h3>
+            <p class="paper-authors">R. A. P. Silva, G. Heidsieck, E. Pacitti, P. Valduriez, Y. Frota, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Journal</span>Concurrency and Computation: Practice and Experience, v. 38, 2026 · <a class="paper-doi" href="https://doi.org/10.1002/cpe.70672" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
           </div>
         </li>
-        <li class="paper-entry" data-year="2025">
-          <span class="paper-year">2025</span>
+        <li class="paper-entry" data-year="2026" data-type="journal">
+          <span class="paper-year">2026</span>
           <div>
-            <h3>DLProv: a suite of provenance services for deep learning workflow analyses</h3>
-            <p class="paper-authors">Débora B. Pina, Liliane N. O. Kunstmann, Adriane Chapman, <b>Daniel de Oliveira</b>, Marta Mattoso</p>
-            <p class="paper-venue">PeerJ Comput. Sci. 11: e2985 (2025)</p>
+            <h3>Optimizing Preventive Police Patrol Routes in Brazilian Cities Using a GRASP-Based Routing Heuristic</h3>
+            <p class="paper-authors">I. Rosseti, E. Canellas, W. Santos, M. Lage, Y. Frota, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Journal</span>Journal of Internet Services and Applications, v. 17, 2026 · <a class="paper-doi" href="https://doi.org/10.5753/jisa.2026.6805" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
           </div>
         </li>
-        <li class="paper-entry" data-year="2025">
+        <li class="paper-entry" data-year="2026" data-type="journal">
+          <span class="paper-year">2026</span>
+          <div>
+            <h3>Provenance Support for Containerized Workflow Analyses in High-Performance Computing Environments</h3>
+            <p class="paper-authors">L. Neves, D. Pina, <b>Daniel de Oliveira</b>, M. Mattoso</p>
+            <p class="paper-venue"><span class="paper-type">Journal</span>Journal of Information and Data Management (JIDM), v. 17, p. 1-12, 2026 · <a class="paper-doi" href="https://doi.org/10.5753/jidm.2026.5723" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2026" data-type="journal">
+          <span class="paper-year">2026</span>
+          <div>
+            <h3>Provenance as the Backbone of Systems-of-Systems Data Governance</h3>
+            <p class="paper-authors">J. L. M. Almeira, D. Pina, R. P. Santos, V. Braganholo, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Journal · Accepted</span>Journal of Information and Data Management (JIDM), 2026 · <a class="paper-doi" href="https://doi.org/10.5753/jidm.2026.7730" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2026" data-type="journal">
+          <span class="paper-year">2026</span>
+          <div>
+            <h3>Querying and Analyzing Interaction Provenance in Urban Visual Analytics</h3>
+            <p class="paper-authors">L. S. Oliveira, Gustavo Moreira, Fabio Miranda, M. Lage, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Journal · Accepted</span>Journal of Information and Data Management (JIDM), 2026</p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2026" data-type="journal">
+          <span class="paper-year">2026</span>
+          <div>
+            <h3>When Prompts Know the Story: Improving LLM Detection of Online Hate Speech</h3>
+            <p class="paper-authors">A. V. Amorim, G. Assis, L. Paiva, Luiz Gustavo Dias, A. Paes, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Journal · Accepted</span>Journal of Information and Data Management (JIDM), 2026 · <a class="paper-doi" href="https://doi.org/10.5753/jidm.2026.7421" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2026" data-type="conference">
+          <span class="paper-year">2026</span>
+          <div>
+            <h3>A Workflow for Automated Cell-Type Annotation in scRNA-seq Using LLMs and Graph-Based Community Detection</h3>
+            <p class="paper-authors">L. G. Castro, J. V. Moraes, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>XIX Brazilian Symposium on Bioinformatics, 2026</p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2026" data-type="conference">
+          <span class="paper-year">2026</span>
+          <div>
+            <h3>AkôSim: Evaluating Multiple Workflow Scheduling Policies in the Computing Continuum</h3>
+            <p class="paper-authors">W. Ferreira, L. Neves, Y. Frota, L. Teylo, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>15th International Workshop Cloud and Edge Computing, and Applications Management (CloudAM), 2026</p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2026" data-type="conference">
+          <span class="paper-year">2026</span>
+          <div>
+            <h3>An Elastic and Auditable Privacy-as-a-Service Approach for Data Lakes</h3>
+            <p class="paper-authors">Thiago Jordão, Wesley Ferreira, Marcos Bedo, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>28th International Conference on Enterprise Information Systems, 2026, p. 280 · <a class="paper-doi" href="https://doi.org/10.5220/0014833800004018" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2026" data-type="conference">
+          <span class="paper-year">2026</span>
+          <div>
+            <h3>AranduFlow: Towards Using Performance and Domain Metadata to Predict and Optimize Dataflow Execution in HPC Environments</h3>
+            <p class="paper-authors">André Pereira, Ubiratam Paula Junior, <b>Daniel de Oliveira</b>, Rafaelli Coutinho</p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>28th International Conference on Enterprise Information Systems, 2026, p. 272 · <a class="paper-doi" href="https://doi.org/10.5220/0014832800004018" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2026" data-type="conference">
+          <span class="paper-year">2026</span>
+          <div>
+            <h3>Beyond Toxicity: Evaluating Language Models for Ableism Detection in Online Social Media</h3>
+            <p class="paper-authors">Annie Amorim, Gabriel Assis, Daniele Pimenta, Débora Pina, Aline Paes, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>XIV Symposium on Knowledge Discovery, Mining and Learning (KDMiLe 2026), p. 73 · <a class="paper-doi" href="https://doi.org/10.5753/kdmile.2026.32055" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2026" data-type="conference">
+          <span class="paper-year">2026</span>
+          <div>
+            <h3>Can Large Language Models Engineer Parallel Workflows?</h3>
+            <p class="paper-authors">Paula Woyames, Liliane Kunstmann, Débora Pina, Marta Mattoso, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>XXVII Simpósio em Sistemas Computacionais de Alto Desempenho (SSCAD 2026), p. 287 · <a class="paper-doi" href="https://doi.org/10.5753/sscad.2026.34933" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2026" data-type="conference">
+          <span class="paper-year">2026</span>
+          <div>
+            <h3>Definição de Acordos de Nível de Serviço Personalizados para Aprendizado de Máquina via Consultas k-Skyband</h3>
+            <p class="paper-authors">G. A. S. Santos, M. V. N. Bedo, Y. Frota, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>XLI Simpósio Brasileiro de Banco de Dados, 2026 · <a class="paper-doi" href="https://doi.org/10.5753/sbbd.2026.249138" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2026" data-type="conference">
+          <span class="paper-year">2026</span>
+          <div>
+            <h3>Do Data Warehouse à Narrativa: Uma Arquitetura HTAP para Análise de Dados de Criminalidade</h3>
+            <p class="paper-authors">R. Silva, D. Ribeiro, A. Tafili, P. Costa-Junior, J. V. S. Leite, R. S. Monteiro, <b>Daniel de Oliveira</b>, M. V. N. Bedo</p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>XLI Simpósio Brasileiro de Banco de Dados, 2026 · <a class="paper-doi" href="https://doi.org/10.5753/sbbd.2026.249116" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2026" data-type="conference">
+          <span class="paper-year">2026</span>
+          <div>
+            <h3>Instrumentation vs. Observability: Provenance Capture Trade-offs in Agentic Workflows</h3>
+            <p class="paper-authors">Valesca Moura, Amal Gueroudji, Daniel Rosendo, Ben Clifford, Kyle Chard, Rafael Ferreira da Silva, <b>Daniel de Oliveira</b>, Renan Souza</p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>2026 IEEE International Conference on eScience (eScience), p. 928 · <a class="paper-doi" href="https://doi.org/10.1109/eScience70237.2026.00157" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2026" data-type="conference">
+          <span class="paper-year">2026</span>
+          <div>
+            <h3>Mineração de Subárvores Frequentes em Árvores Filogenéticas usando Conjuntos de Itens Frequentes Maximais</h3>
+            <p class="paper-authors">J. V. Moraes, L. G. Santos, I. Rosseti, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>XX Brazilian e-Science Workshop (BreSci 2026) · <a class="paper-doi" href="https://doi.org/10.5753/bresci.2026.249337" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2026" data-type="conference">
+          <span class="paper-year">2026</span>
+          <div>
+            <h3>On Provenance in Model Fusion</h3>
+            <p class="paper-authors">A. V. Amorim, J. V. Moraes, D. Pina, Aline Paes, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>XLI Simpósio Brasileiro de Banco de Dados, 2026 · <a class="paper-doi" href="https://doi.org/10.5753/sbbd.2026.249455" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2026" data-type="conference">
+          <span class="paper-year">2026</span>
+          <div>
+            <h3>PhyloTreeMiner: Integração de Dados Heterogêneos e Consultas em Grafos para Mineração de Padrões Filogenéticos</h3>
+            <p class="paper-authors">J. V. Moraes, L. G. Santos, I. Rosseti, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>41º Simpósio Brasileiro de Banco de Dados (SBBD 2026) (Anais Estendidos) · <a class="paper-doi" href="https://doi.org/10.5753/sbbd_estendido.2026.249350" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2026" data-type="conference">
+          <span class="paper-year">2026</span>
+          <div>
+            <h3>Podemos Confiar em LLMs na Recomendação Clínica? Uma Avaliação Preliminar sobre Viés e Confiabilidade</h3>
+            <p class="paper-authors">C. Ferrari, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>XX Brazilian e-Science Workshop (BreSci 2026) · <a class="paper-doi" href="https://doi.org/10.5753/bresci.2026.249437" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2026" data-type="conference">
+          <span class="paper-year">2026</span>
+          <div>
+            <h3>PROV-AGENT-LOOP: Provenance Data Management for Agentic Loop Engineering</h3>
+            <p class="paper-authors">V. Moura, G. Padovani, <b>Daniel de Oliveira</b>, R. F. Silva, R. S. Souza</p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>The 1st International Workshop on Agentic AI for HPC (AgenticAI4HPC&#x27;26), 2026 · <a class="paper-doi" href="https://doi.org/10.1109/SCW72768.2026.00161" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2026" data-type="conference">
+          <span class="paper-year">2026</span>
+          <div>
+            <h3>Provenance Graph Integration in Scientific Machine Learning Multi-workflows</h3>
+            <p class="paper-authors">D. Pina, L. M. Dias, M. C. S. Lopes, <b>Daniel de Oliveira</b>, M. Mattoso</p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>XLI Simpósio Brasileiro de Banco de Dados, 2026 · <a class="paper-doi" href="https://doi.org/10.5753/sbbd.2026.249458" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2026" data-type="conference">
+          <span class="paper-year">2026</span>
+          <div>
+            <h3>Public Procurement Risk Indicators from Open Government Data and Provenance Model</h3>
+            <p class="paper-authors">I. Sampaio, F. C. Bernardini, J. Viterbo, <b>Daniel de Oliveira</b>, S. Fontes</p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>EGOV-CeDEM-ePart International Conference 2026</p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2026" data-type="conference">
+          <span class="paper-year">2026</span>
+          <div>
+            <h3>Reveal: A Provenance-Aware System for Multimodal Urban Data Exploration</h3>
+            <p class="paper-authors">L. Ferreira, O. L. Rulff, Maryam Hosseini, A. Paes, <b>Daniel de Oliveira</b>, Fabio Miranda, M. Lage</p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>Brazilian Symposium on Computer Graphics and Image Processing (SIBGRAPI 2026)</p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2026" data-type="conference">
+          <span class="paper-year">2026</span>
+          <div>
+            <h3>Rumo a Duas Décadas de Publicações em Banco de Dados: Uma Análise dos Artigos do JIDM</h3>
+            <p class="paper-authors">E. Blanco, J. Santos, M. Holanda, V. Braganholo, Marcos V.N. Bedo, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>XLI Simpósio Brasileiro de Banco de Dados, 2026 · <a class="paper-doi" href="https://doi.org/10.5753/sbbd.2026.249459" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2026" data-type="conference">
+          <span class="paper-year">2026</span>
+          <div>
+            <h3>Triptych: Integrando Dados, Código e Publicações para Pesquisa Científica</h3>
+            <p class="paper-authors">Y. Rolim, Liliane Kunstmann, D. Pina, C. F. Dorneles, M. Lage, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>XLI Simpósio Brasileiro de Banco de Dados, 2026 · <a class="paper-doi" href="https://doi.org/10.5753/sbbd.2026.249214" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2026" data-type="conference">
+          <span class="paper-year">2026</span>
+          <div>
+            <h3>Uma Abordagem Orientada a Dados de Proveniência para Rastreabilidade de Workflows Agênticos</h3>
+            <p class="paper-authors">V. Sousa, S. Fiorini, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>XLI Simpósio Brasileiro de Banco de Dados, 2026 · <a class="paper-doi" href="https://doi.org/10.5753/sbbd.2026.249150" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2026" data-type="conference">
+          <span class="paper-year">2026</span>
+          <div>
+            <h3>Understanding Storage Trade-offs for Containerized Dataflows Across the Computing Continuum</h3>
+            <p class="paper-authors">W. Ferreira, L. Viana, L. Natan, Liliane Kunstmann, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>XLI Simpósio Brasileiro de Banco de Dados, 2026 · <a class="paper-doi" href="https://doi.org/10.5753/sbbd.2026.249438" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2026" data-type="chapter">
+          <span class="paper-year">2026</span>
+          <div>
+            <h3>Enriching ETL with Provenance Data</h3>
+            <p class="paper-authors">Matheus Vieira, Thiago de Oliveira, Leandro Cicco, <b>Daniel de Oliveira</b>, Marcos Bedo</p>
+            <p class="paper-venue"><span class="paper-type">Book chapter</span>Lecture Notes in Business Information Processing (Springer), p. 243-259, 2026 · <a class="paper-doi" href="https://doi.org/10.1007/978-3-032-08573-3_10" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2025" data-type="journal">
           <span class="paper-year">2025</span>
           <div>
             <h3>Breadcrumbs for your Deep Learning Model: Following Provenance Traces with DLProv</h3>
-            <p class="paper-authors">Débora B. Pina, Liliane N. O. Kunstmann, <b>Daniel de Oliveira</b>, Marta Mattoso</p>
-            <p class="paper-venue">Softw. Impacts 23: 100730 (2025)</p>
+            <p class="paper-authors">Débora Pina, Liliane Kunstmann, <b>Daniel de Oliveira</b>, Marta Mattoso</p>
+            <p class="paper-venue"><span class="paper-type">Journal</span>Software Impacts, v. 23, p. 100730, 2025 · <a class="paper-doi" href="https://doi.org/10.1016/j.simpa.2024.100730" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
           </div>
         </li>
-        <li class="paper-entry" data-year="2025">
+        <li class="paper-entry" data-year="2025" data-type="journal">
           <span class="paper-year">2025</span>
           <div>
             <h3>Curio: A Dataflow-Based Framework for Collaborative Urban Visual Analytics</h3>
-            <p class="paper-authors">Gustavo Moreira, Maryam Hosseini, Carolina Veiga Ferreira de Souza, Lucas Alexandre, Nicola Colaninno, <b>Daniel de Oliveira</b>, Nivan Ferreira, Marcos Lage, Fabio Miranda</p>
-            <p class="paper-venue">IEEE Trans. Vis. Comput. Graph. 31(1): 1224-1234 (2025)</p>
+            <p class="paper-authors">Gustavo Moreira, Maryam Hosseini, Carolina Veiga, Lucas Alexandre, Nicola Colaninno, <b>Daniel de Oliveira</b>, Nivan Ferreira, Marcos Lage, Fabio Miranda</p>
+            <p class="paper-venue"><span class="paper-type">Journal</span>IEEE Transactions on Visualization and Computer Graphics, v. 31, p. 1224-1234, 2025 · <a class="paper-doi" href="https://doi.org/10.1109/TVCG.2024.3456353" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
           </div>
         </li>
-        <li class="paper-entry" data-year="2025">
+        <li class="paper-entry" data-year="2025" data-type="journal">
           <span class="paper-year">2025</span>
           <div>
-            <h3>Warehousing Data for Brand Health and Reputation with AI-Driven Scores in NewSQL Architectures: Opportunities and Challenges</h3>
-            <p class="paper-authors">Paulo R. Siqueira, Rodrigo A. C. Dias, João Silva-Leite, Paulo Mann, Rodrigo Salvador Monteiro, <b>Daniel de Oliveira</b>, Marcos Bedo</p>
-            <p class="paper-venue">ICEIS (1) 2025: 51-62</p>
+            <h3>DLProv: a suite of provenance services for deep learning workflow analyses</h3>
+            <p class="paper-authors">D. Pina, Liliane Kunstmann, <b>Daniel de Oliveira</b>, M. Mattoso</p>
+            <p class="paper-venue"><span class="paper-type">Journal</span>PeerJ Computer Science, v. 11, p. e2985, 2025 · <a class="paper-doi" href="https://doi.org/10.7717/peerj-cs.2985" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
           </div>
         </li>
-        <li class="paper-entry" data-year="2025">
+        <li class="paper-entry" data-year="2025" data-type="journal">
           <span class="paper-year">2025</span>
           <div>
-            <h3>Scalable Reputation Management: A Multi-Task Prompting Approach Using Fine-Tuned PLMs for Sentiment and Topic Classification</h3>
-            <p class="paper-authors">Paulo R. S. da Costa Jr., Matheus Utino, João Silva-Leite, Lyncoln S. de Oliveira, Rodrigo Salvador Monteiro, Rodrigo A. C. Dias, <b>Daniel de Oliveira</b>, Paulo Mann, Marcos Bedo</p>
-            <p class="paper-venue">ICWSM 2025: 1735-1747</p>
+            <h3>Evaluating text representations for unsupervised legal semantic textual similarity in Brazilian Portuguese</h3>
+            <p class="paper-authors">D. P. Silva Junior, <b>Daniel de Oliveira</b>, A. Paes</p>
+            <p class="paper-venue"><span class="paper-type">Journal</span>Discover Data, v. 3, p. 23, 2025 · <a class="paper-doi" href="https://doi.org/10.1007/s44248-025-00052-4" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
           </div>
         </li>
-        <li class="paper-entry" data-year="2025">
+        <li class="paper-entry" data-year="2025" data-type="journal">
+          <span class="paper-year">2025</span>
+          <div>
+            <h3>Exploring Evolutionary Patterns: A Jupyter Notebook for Discovering Frequent Subtrees in Phylogenetic Tree Databases</h3>
+            <p class="paper-authors">J. V. Moraes, C. Ferrari, I. Rosseti, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Journal</span>Journal of Information and Data Management (JIDM), v. 16, p. 232-239, 2025 · <a class="paper-doi" href="https://doi.org/10.5753/jidm.2025.4361" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2025" data-type="journal">
+          <span class="paper-year">2025</span>
+          <div>
+            <h3>Optimizing Resource Estimation for Scientific Workflows in HPC Environments: A Layered-Bucket Heuristic Approach</h3>
+            <p class="paper-authors">L. Alvarenga, Y. Frota, <b>Daniel de Oliveira</b>, R. Coutinho</p>
+            <p class="paper-venue"><span class="paper-type">Journal</span>Concurrency and Computation: Practice and Experience, v. 37, 2025 · <a class="paper-doi" href="https://doi.org/10.1002/cpe.8381" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2025" data-type="journal">
+          <span class="paper-year">2025</span>
+          <div>
+            <h3>PATSA-BIL: Pipeline for automated texture and structure analysis of borehole image logs</h3>
+            <p class="paper-authors">A. M. Souza, M. A. Cruz, P. Braga, R. Pivas, R. Dias, P. Siqueira, W. A. Trevizan, C. M. Jesus, R. S. Monteiro, F. C. Bernardini, L. A. F. Fernandes, E. P. M. Sousa, <b>Daniel de Oliveira</b>, M. V. N. Bedo</p>
+            <p class="paper-venue"><span class="paper-type">Journal</span>Expert Systems with Applications, p. 127345, 2025 · <a class="paper-doi" href="https://doi.org/10.1016/j.eswa.2025.127345" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2025" data-type="journal">
+          <span class="paper-year">2025</span>
+          <div>
+            <h3>Provenance-based Data Analysis in Block-based Programming for Application Development</h3>
+            <p class="paper-authors">N. Arruda, S. L. Martins, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Journal</span>Informatics in Education, v. 24, p. 431-470, 2025 · <a class="paper-doi" href="https://doi.org/10.15388/infedu.2025.21" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2025" data-type="conference">
+          <span class="paper-year">2025</span>
+          <div>
+            <h3>A Weighted Bi-objective Strategy for Executing Scientific Workflows in Containerized Environments</h3>
+            <p class="paper-authors">W. Ferreira, Liliane Kunstmann, Y. Frota, L. Teylo, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>XXVI Simpósio em Sistemas Computacionais de Alto Desempenho, 2025 · <a class="paper-doi" href="https://doi.org/10.5753/sscad.2025.16730" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2025" data-type="conference">
+          <span class="paper-year">2025</span>
+          <div>
+            <h3>ARANI: Uma Abordagem Baseada em Linha de Experimento para Preservação de Privacidade em Data Lakes</h3>
+            <p class="paper-authors">T. Jordao, M. V. N. Bedo, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>XL Simpósio Brasileiro de Banco de Dados (SBBD 2025) · <a class="paper-doi" href="https://doi.org/10.5753/sbbd.2025.247756" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2025" data-type="conference">
+          <span class="paper-year">2025</span>
+          <div>
+            <h3>Avaliação da Capacidade de LLMs para Especificar Workflows</h3>
+            <p class="paper-authors">P. Woyames, L. Neves, D. Pina, M. Mattoso, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>XIX Brazilian e-Science Workshop (BreSci 2025) · <a class="paper-doi" href="https://doi.org/10.5753/bresci.2025.248218" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2025" data-type="conference">
+          <span class="paper-year">2025</span>
+          <div>
+            <h3>Dados de Proveniência como Cidadãos de Primeira Classe para Análises de Workflows em Aprendizado Profundo</h3>
+            <p class="paper-authors">D. Pina, <b>Daniel de Oliveira</b>, M. Mattoso</p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>40º Simpósio Brasileiro de Banco de Dados (SBBD 2025) (Anais Estendidos) · <a class="paper-doi" href="https://doi.org/10.5753/sbbd_estendido.2025.247618" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2025" data-type="conference">
+          <span class="paper-year">2025</span>
+          <div>
+            <h3>Dataflow Analysis of Serverless Scientific Applications using Provenance Data</h3>
+            <p class="paper-authors">M. W. Messina Ribeiro, U. Paula Junior, Liliane Kunstmann, Y. Frota, I. Rosseti, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>40º Simpósio Brasileiro de Banco de Dados (SBBD 2025) · <a class="paper-doi" href="https://doi.org/10.5753/sbbd.2025.247000" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2025" data-type="conference">
+          <span class="paper-year">2025</span>
+          <div>
+            <h3>Detecting Anomalous Vessel Trajectories: A Collaborative Clustering-Based Approach</h3>
+            <p class="paper-authors">C. Ribeiro, M. V. N. Bedo, R. S. Mello, A. Paes, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>40º Simpósio Brasileiro de Banco de Dados (SBBD 2025) · <a class="paper-doi" href="https://doi.org/10.5753/sbbd.2025.247003" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2025" data-type="conference">
+          <span class="paper-year">2025</span>
+          <div>
+            <h3>Domínio Delimitado, Ódio Exposto: O Uso de Prompts para Identificação de Discurso de Ódio Online com LLMs</h3>
+            <p class="paper-authors">L. Paiva, G. Assis, A. V. Amorim, Luiz Gustavo Dias, A. Paes, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>40º Simpósio Brasileiro de Banco de Dados (SBBD 2025) · <a class="paper-doi" href="https://doi.org/10.5753/sbbd.2025.247279" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2025" data-type="conference">
+          <span class="paper-year">2025</span>
+          <div>
+            <h3>Em Busca de uma Infraestrutura Aberta para Experimentos de Aprendizado Profundo: Integração da DLProv e Dataverse</h3>
+            <p class="paper-authors">D. Pina, L. Neves, M. Mattoso, M. Lage, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>XIX Brazilian e-Science Workshop (BreSci 2025) · <a class="paper-doi" href="https://doi.org/10.5753/bresci.2025.248217" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2025" data-type="conference">
+          <span class="paper-year">2025</span>
+          <div>
+            <h3>Entre Máquinas Virtuais e Funções Serverless: Uma Abordagem Heurística para o Escalonamento de Workflows Científicos em Nuvens de Computadores</h3>
+            <p class="paper-authors">M. W. Messina Ribeiro, M. Jehle, U. Paula Junior, Y. Frota, I. Rosseti, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>LVII Simpósio Brasileiro de Pesquisa Operacional, 2025 · <a class="paper-doi" href="https://doi.org/10.59254/sbpo-2025-212285" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2025" data-type="conference">
+          <span class="paper-year">2025</span>
+          <div>
+            <h3>Exploring Language Model Fusion to Improve Generalization in Portuguese Hate Speech Detection</h3>
+            <p class="paper-authors">Annie Amorim, Gabriel Assis, <b>Daniel de Oliveira</b>, Aline Paes</p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>2025 28th International Conference on Information Fusion (FUSION) · <a class="paper-doi" href="https://doi.org/10.23919/fusion65864.2025.11124084" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2025" data-type="conference">
+          <span class="paper-year">2025</span>
+          <div>
+            <h3>Federated Outlier Detection for Astronomical Data: Performance Analysis on Commercial Clouds</h3>
+            <p class="paper-authors">C. Lopes, W. Ferreira, J. Gschwend, L. A. N. Costa, R. F. Silva, M. Mattoso, A. Paes, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>XXVI Simpósio em Sistemas Computacionais de Alto Desempenho, 2025 · <a class="paper-doi" href="https://doi.org/10.5753/sscad.2025.16731" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2025" data-type="conference">
+          <span class="paper-year">2025</span>
+          <div>
+            <h3>Governança de Dados em Sistemas de Sistemas: Uma Abordagem Orientada à Dados de Proveniência</h3>
+            <p class="paper-authors">J. L. M. Almeira, V. Braganholo, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>40º Simpósio Brasileiro de Banco de Dados (SBBD 2025) · <a class="paper-doi" href="https://doi.org/10.5753/sbbd.2025.247059" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2025" data-type="conference">
+          <span class="paper-year">2025</span>
+          <div>
+            <h3>Integrating Machine Learning and Data Augmentation for Automated Texture Classification in Borehole Image Logs</h3>
+            <p class="paper-authors">A. M. Souza, M. A. Cruz, P. M. C. Braga, R. Piva, R. A. C. Dias, P. Siqueira, W. A. Trevizan, C. M. Jesus, C. Bazzarella, R. S. Monteiro, F. C. Bernardini, L. A. F. Fernandes, E. P. M. Sousa, M. T. Cazzolato, <b>Daniel de Oliveira</b>, M. V. N. Bedo</p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>Society of Petrophysicists and Well Log Analysts Annual Symposium (SPWLA 2025) · <a class="paper-doi" href="https://doi.org/10.30632/SPWLA-2025-0109" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2025" data-type="conference">
           <span class="paper-year">2025</span>
           <div>
             <h3>Language Flavors in the Lusophone World: A BERT-Based Social Media Study of Portuguese in Brazil, Portugal, and Mozambique</h3>
             <p class="paper-authors">Annie Amorim, Gabriel Assis, Laura Ribeiro, <b>Daniel de Oliveira</b>, Aline Paes</p>
-            <p class="paper-venue">SAC 2025: 1927-1934</p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>SAC &#x27;25: 40th ACM/SIGAPP Symposium on Applied Computing, 2025, p. 1927 · <a class="paper-doi" href="https://doi.org/10.1145/3672608.3707931" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
           </div>
         </li>
-        <li class="paper-entry" data-year="2024">
+        <li class="paper-entry" data-year="2025" data-type="conference">
+          <span class="paper-year">2025</span>
+          <div>
+            <h3>Mind the Context: Enriching Knowledge Graphs with Rules and Mappings</h3>
+            <p class="paper-authors">V. Santos, <b>Daniel de Oliveira</b>, D. Schwabe, E. H. Haeusler, F. Baiao, S. Lifschitz</p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>16th IEEE International Conference on Knowledge Graphs (ICKG 2025) · <a class="paper-doi" href="https://doi.org/10.1109/ICKG66886.2025.00015" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2025" data-type="conference">
+          <span class="paper-year">2025</span>
+          <div>
+            <h3>Plug and Flow: Execução de Workflows Científicos em Contêineres com o Middleware AkôFlow</h3>
+            <p class="paper-authors">W. Ferreira, L. Neves, R. Garcia, M. V. N. Bedo, A. Paes, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>40º Simpósio Brasileiro de Banco de Dados (SBBD 2025) (Anais Estendidos) · <a class="paper-doi" href="https://doi.org/10.5753/sbbd_estendido.2025.247648" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2025" data-type="conference">
+          <span class="paper-year">2025</span>
+          <div>
+            <h3>Real-Time Monitoring and Historical Analysis of Rainfall and its Impacts on Urban Areas</h3>
+            <p class="paper-authors">Fábio Victorino da Cruz, Fabio Miranda, Aline Paes, <b>Daniel de Oliveira</b>, Marcos Lage</p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>2025 38th SIBGRAPI Conference on Graphics, Patterns and Images (SIBGRAPI) · <a class="paper-doi" href="https://doi.org/10.1109/SIBGRAPI67909.2025.11223362" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2025" data-type="conference">
+          <span class="paper-year">2025</span>
+          <div>
+            <h3>Scalable Reputation Management: A Multi-task Prompting Approach Using Fine-tuned PLMs for Sentiment and Topic Classification</h3>
+            <p class="paper-authors">P. Siqueira, M. Utino, J. V. S. Leite, L. S. Oliveira, R. Marcacini, R. Dias, <b>Daniel de Oliveira</b>, P. Mann, M. V. N. Bedo</p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>International AAAI Conference on Web and Social Media, 2025 · <a class="paper-doi" href="https://doi.org/10.1609/icwsm.v19i1.35898" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2025" data-type="conference">
+          <span class="paper-year">2025</span>
+          <div>
+            <h3>Towards Enabling the Analysis of Visual Exploration Processes through Interaction Provenance</h3>
+            <p class="paper-authors">L. S. Oliveira, G. M. Moreira, F. M. N. Miranda, M. Lage, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>40º Simpósio Brasileiro de Banco de Dados (SBBD 2025) · <a class="paper-doi" href="https://doi.org/10.5753/sbbd.2025.247765" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2025" data-type="conference">
+          <span class="paper-year">2025</span>
+          <div>
+            <h3>Tudo em Todo Lugar ao Mesmo Tempo: Rastreabilidade de Dados em Cidades Inteligentes por meio de Proveniência</h3>
+            <p class="paper-authors">M. L. F. Falci, D. Pina, Liliane Kunstmann, V. Braganholo, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>40º Simpósio Brasileiro de Banco de Dados (SBBD 2025) · <a class="paper-doi" href="https://doi.org/10.5753/sbbd.2025.247252" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2025" data-type="conference">
+          <span class="paper-year">2025</span>
+          <div>
+            <h3>Uso de Shadow Pipelines para Garantir Adequação de Pipelines ETL à LGPD</h3>
+            <p class="paper-authors">R. Albuquerque, M. V. N. Bedo, L. B. S. Schwaitzer, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>40º Simpósio Brasileiro de Banco de Dados (SBBD 2025) · <a class="paper-doi" href="https://doi.org/10.5753/sbbd.2025.247001" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2025" data-type="conference">
+          <span class="paper-year">2025</span>
+          <div>
+            <h3>Warehousing Data for Brand Health and Reputation with AI-Driven Scores in NewSQL Architectures: Opportunities and Challenges</h3>
+            <p class="paper-authors">Paulo Siqueira, Rodrigo Dias, João Silva-Leite, Paulo Mann, Rodrigo Salvador, <b>Daniel de Oliveira</b>, Marcos Bedo</p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>27th International Conference on Enterprise Information Systems, 2025, p. 51 · <a class="paper-doi" href="https://doi.org/10.5220/0013279800003929" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2025" data-type="chapter">
+          <span class="paper-year">2025</span>
+          <div>
+            <h3>An architecture for data management in Digital Twins for Smart Cities</h3>
+            <p class="paper-authors">K. Becker, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Book chapter</span>In: T. A. Nguyen (Ed.), Digital Twin and Blockchain for Sensor Networks in Smart Cities (Elsevier), p. 137-157, 2025 · <a class="paper-doi" href="https://doi.org/10.1016/B978-0-443-30076-9.00007-8" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2024" data-type="journal">
+          <span class="paper-year">2024</span>
+          <div>
+            <h3>Datasets for Portuguese Legal Semantic Textual Similarity</h3>
+            <p class="paper-authors">D. P. Silva Junior, P. R. S. Corval, <b>Daniel de Oliveira</b>, A. Paes</p>
+            <p class="paper-venue"><span class="paper-type">Journal</span>Journal of Information and Data Management (JIDM), v. 15, p. 206-215, 2024 · <a class="paper-doi" href="https://doi.org/10.5753/jidm.2024.3564" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2024" data-type="journal">
+          <span class="paper-year">2024</span>
+          <div>
+            <h3>Explorando Técnicas de Aprendizado em Modelos de Linguagem para Classificação de Discurso de Ódio e Ofensivo em Português</h3>
+            <p class="paper-authors">G. Assis, A. V. Amorim, J. Carvalho, M. Ferro, <b>Daniel de Oliveira</b>, D. Q. C. Vianna, A. Paes</p>
+            <p class="paper-venue"><span class="paper-type">Journal</span>Linguamática, v. 16, p. 1-23, 2024 · <a class="paper-doi" href="https://doi.org/10.21814/lm.16.2.446" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2024" data-type="journal">
           <span class="paper-year">2024</span>
           <div>
             <h3>MAESTRO: a lightweight ontology-based framework for composing and analyzing script-based scientific experiments</h3>
             <p class="paper-authors">Luiz Gustavo Dias, Bruno Lopes, <b>Daniel de Oliveira</b></p>
-            <p class="paper-venue">Knowl. Inf. Syst. 66(10): 5959-6000 (2024)</p>
+            <p class="paper-venue"><span class="paper-type">Journal</span>Knowledge and Information Systems, v. 66, p. 5959-6000, 2024 · <a class="paper-doi" href="https://doi.org/10.1007/s10115-024-02134-2" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
           </div>
         </li>
-        <li class="paper-entry" data-year="2024">
+        <li class="paper-entry" data-year="2024" data-type="journal">
           <span class="paper-year">2024</span>
           <div>
-            <h3>Explorando Técnicas de Aprendizado em Modelos de Linguagem para Classificação de Discurso de Ódio e Ofensivo em Português</h3>
-            <p class="paper-authors">Gabriel Assis, Annie Amorim, Jonnathan Carvalho, Mariza Ferro, <b>Daniel de Oliveira</b>, Daniela Vianna, Aline Paes</p>
-            <p class="paper-venue">Linguamática 16(2): 91-113 (2024)</p>
+            <h3>PROWIS: A Visual Approach for Building, Managing, and Analyzing Weather Simulation Ensembles at Runtime</h3>
+            <p class="paper-authors">Carolina Veiga Ferreira de Souza, Suzanna Maria Bonnet, <b>Daniel de Oliveira</b>, Marcio Cataldi, Fabio Miranda, Marcos Lage</p>
+            <p class="paper-venue"><span class="paper-type">Journal</span>IEEE Transactions on Visualization and Computer Graphics, v. 30, p. 738-747, 2024 · <a class="paper-doi" href="https://doi.org/10.1109/TVCG.2023.3326514" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
           </div>
         </li>
-        <li class="paper-entry" data-year="2024">
+        <li class="paper-entry" data-year="2024" data-type="journal">
           <span class="paper-year">2024</span>
           <div>
             <h3>SAMbA-RaP is music to scientists&#x27; ears: Adding provenance support to spark-based scientific workflows</h3>
-            <p class="paper-authors">Thaylon Guedes, Marta Mattoso, Marcos V. N. Bedo, <b>Daniel de Oliveira</b></p>
-            <p class="paper-venue">SoftwareX 28: 101927 (2024)</p>
+            <p class="paper-authors">T. Guedes, M. Mattoso, M. V. N. Bedo, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Journal</span>SoftwareX, v. 28, p. 101927, 2024 · <a class="paper-doi" href="https://doi.org/10.1016/j.softx.2024.101927" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
           </div>
         </li>
-        <li class="paper-entry" data-year="2024">
+        <li class="paper-entry" data-year="2024" data-type="conference">
           <span class="paper-year">2024</span>
           <div>
-            <h3>PW: A Visual Approach for Building, Managing, and Analyzing Weather Simulation Ensembles at Runtime</h3>
-            <p class="paper-authors">Carolina Veiga Ferreira de Souza, Suzanna Maria Bonnet, <b>Daniel de Oliveira</b>, Márcio Cataldi, Fabio Miranda, Marcos Lage</p>
-            <p class="paper-venue">IEEE Trans. Vis. Comput. Graph. 30(1): 738-747 (2024)</p>
+            <h3>Adicionando suporte à diversificação de resultados em índices HNSW considerando espaços de baixa e alta dimensionalidade</h3>
+            <p class="paper-authors">M. Weber, J. V. S. Leite, L. F. D. Santos, <b>Daniel de Oliveira</b>, M. V. N. Bedo</p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>XXXIX Simpósio Brasileiro de Banco de Dados (SBBD), 2024 · <a class="paper-doi" href="https://doi.org/10.5753/sbbd.2024.240618" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
           </div>
         </li>
-        <li class="paper-entry" data-year="2024">
+        <li class="paper-entry" data-year="2024" data-type="conference">
           <span class="paper-year">2024</span>
           <div>
             <h3>Aggregating embeddings from image and radiology reports for multimodal Chest-CT retrieval</h3>
-            <p class="paper-authors">João Silva-Leite, Cristina A. P. Fontes, Alair S. Santos, Diogo G. Correa, Marcel Koenigkam-Santos, Paulo M. Azevedo-Marques, <b>Daniel de Oliveira</b>, Aline Paes, Marcos V. N. Bedo</p>
-            <p class="paper-venue">CBMS 2024: 309-314</p>
+            <p class="paper-authors">J. V. S. Leite, C. A. P. Fontes, A. S. Santos, D. G. Correa, M. Koenigkam-Santos, P. M. Azevedo-Marques, <b>Daniel de Oliveira</b>, A. Paes, M. V. N. Bedo</p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>37th IEEE International Symposium on Computer-Based Medical Systems (IEEE CBMS2024) · <a class="paper-doi" href="https://doi.org/10.1109/CBMS61543.2024.00058" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
           </div>
         </li>
-        <li class="paper-entry" data-year="2024">
+        <li class="paper-entry" data-year="2024" data-type="conference">
           <span class="paper-year">2024</span>
           <div>
-            <h3>DLProv: A Data-Centric Support for Deep Learning Workflow Analyses</h3>
-            <p class="paper-authors">Débora B. Pina, Adriane Chapman, Liliane N. O. Kunstmann, <b>Daniel de Oliveira</b>, Marta Mattoso</p>
-            <p class="paper-venue">DEEM@SIGMOD 2024: 77-85</p>
+            <h3>AkôFlow: um Middleware para Execução de Workflows Científicos em Múltiplos Ambientes Conteinerizados</h3>
+            <p class="paper-authors">W. Ferreira, L. Neves, A. Paes, M. V. N. Bedo, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>XXXIX Simpósio Brasileiro de Banco de Dados (SBBD), 2024 · <a class="paper-doi" href="https://doi.org/10.5753/sbbd.2024.241126" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
           </div>
         </li>
-        <li class="paper-entry" data-year="2024">
-          <span class="paper-year">2024</span>
-          <div>
-            <h3>Enriching Hierarchical Navigable Small World Searches with Result Diversification</h3>
-            <p class="paper-authors">Mauro Weber, João Silva-Leite, Lúcio F. D. Santos, <b>Daniel de Oliveira</b>, Marcos V. N. Bedo</p>
-            <p class="paper-venue">DEXA (1) 2024: 75-80</p>
-          </div>
-        </li>
-        <li class="paper-entry" data-year="2024">
+        <li class="paper-entry" data-year="2024" data-type="conference">
           <span class="paper-year">2024</span>
           <div>
             <h3>APOENA: Towards a Cloud Dimensioning Approach for Executing SQL-like Workloads Using Machine Learning and Provenance</h3>
             <p class="paper-authors">Raslan Ribeiro, Rafaelli Coutinho, <b>Daniel de Oliveira</b></p>
-            <p class="paper-venue">ICEIS (1) 2024: 289-296</p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>26th International Conference on Enterprise Information Systems, 2024, p. 289 · <a class="paper-doi" href="https://doi.org/10.5220/0012633000003690" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
           </div>
         </li>
-        <li class="paper-entry" data-year="2024">
+        <li class="paper-entry" data-year="2024" data-type="conference">
           <span class="paper-year">2024</span>
           <div>
-            <h3>From Tracking Lineage to Enhancing Data Quality and Auditing: Adding Provenance Support to Data Warehouses with ProvETL</h3>
-            <p class="paper-authors">Matheus Vieira, Thiago de Oliveira, Leandro Cicco, <b>Daniel de Oliveira</b>, Marcos V. N. Bedo</p>
-            <p class="paper-venue">ICEIS (1) 2024: 313-320</p>
+            <h3>Assegurando a Confidencialidade de Dados de Workflows Executados em Nuvens de Computadores: Abordagens Heurísticas e Exatas</h3>
+            <p class="paper-authors">Yuri Frota, Rodrigo A. P. Silva, <b>Daniel de Oliveira</b>, Esther Pacitti</p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>LVI Simpósio Brasileiro de Pesquisa Operacional (SBPO 2024) · <a class="paper-doi" href="https://doi.org/10.59254/sbpo-2024-193619" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
           </div>
         </li>
-        <li class="paper-entry" data-year="2024">
+        <li class="paper-entry" data-year="2024" data-type="conference">
           <span class="paper-year">2024</span>
           <div>
-            <h3>SPARQL can also talk in Portuguese: answering natural language questions with knowledge graphs</h3>
-            <p class="paper-authors">Elbe Miranda, Aline Paes, <b>Daniel de Oliveira</b></p>
-            <p class="paper-venue">PROPOR (1) 2024: 56-66</p>
+            <h3>Busca e Recuperação de Workflows em Repositórios por meio de Transformers e Modelagem de Tópicos</h3>
+            <p class="paper-authors">L. S. Oliveira, A. V. Amorim, M. Lage, A. Paes, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>Brazilian e-Science Workshop (BreSci 2024) · <a class="paper-doi" href="https://doi.org/10.5753/bresci.2024.243907" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
           </div>
         </li>
-        <li class="paper-entry" data-year="2024">
+        <li class="paper-entry" data-year="2024" data-type="conference">
+          <span class="paper-year">2024</span>
+          <div>
+            <h3>Can SPARQL Talk in Portuguese? Answering Questions in Natural Language Using Knowledge Graphs</h3>
+            <p class="paper-authors">E. A. Miranda, <b>Daniel de Oliveira</b>, A. Paes</p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>16th International Conference on Computational Processing of Portuguese (PROPOR 2024)</p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2024" data-type="conference">
+          <span class="paper-year">2024</span>
+          <div>
+            <h3>Challenging Linguistic and Cultural Diversity: Evaluation of AI Models in the Detection of Hate Speech in Brazilian Social Networks</h3>
+            <p class="paper-authors">Annie Amorim, Gabriel Assis, Jonnathan Carvalho, Daniela Vianna, <b>Daniel de Oliveira</b>, Mariza Ferro, Aline Paes</p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>LatinX in AI Workshop at NAACL 2024 · <a class="paper-doi" href="https://doi.org/10.52591/lxai2024062114" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2024" data-type="conference">
+          <span class="paper-year">2024</span>
+          <div>
+            <h3>DLProv: A Data-Centric Support for Deep Learning Workflow Analyses</h3>
+            <p class="paper-authors">D. Pina, Liliane Kunstmann, <b>Daniel de Oliveira</b>, M. L. Q. Mattoso</p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>Data Management for End-to-End Machine Learning Workshop (in conjunction with SIGMOD/PODS 2024) · <a class="paper-doi" href="https://doi.org/10.1145/3650203.3663337" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2024" data-type="conference">
+          <span class="paper-year">2024</span>
+          <div>
+            <h3>Enriching Hierarchical Navigable Small World searches with result diversification</h3>
+            <p class="paper-authors">M. Weber, J. V. S. Leite, L. F. D. Santos, <b>Daniel de Oliveira</b>, M. V. N. Bedo</p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>International Conference on Database and Expert Systems Applications (DEXA 2024) · <a class="paper-doi" href="https://doi.org/10.1007/978-3-031-68309-1_6" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2024" data-type="conference">
           <span class="paper-year">2024</span>
           <div>
             <h3>Exploring Portuguese Hate Speech Detection in Low-Resource Settings: Lightly Tuning Encoder Models or In-Context Learning of Large Models?</h3>
-            <p class="paper-authors">Gabriel Assis, Annie Amorim, Jonnatahn Carvalho, <b>Daniel de Oliveira</b>, Daniela Q. C. Vianna, Aline Paes</p>
-            <p class="paper-venue">PROPOR (1) 2024: 301-311</p>
+            <p class="paper-authors">G. Assis, A. V. Amorim, J. Carvalho, <b>Daniel de Oliveira</b>, D. Vianna, A. Paes</p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>16th International Conference on Computational Processing of Portuguese (PROPOR 2024)</p>
           </div>
         </li>
-        <li class="paper-entry" data-year="2024">
+        <li class="paper-entry" data-year="2024" data-type="conference">
           <span class="paper-year">2024</span>
           <div>
-            <h3>Adicionando suporte à diversificação de resultados em índices HNSW considerando espaços de baixa e alta dimensionalidade</h3>
-            <p class="paper-authors">Mauro Weber, João Silva-Leite, Lúcio F. D. Santos, <b>Daniel de Oliveira</b>, Marcos Bedo</p>
-            <p class="paper-venue">SBBD 2024: 14-26</p>
+            <h3>Exploring Portuguese Hate Speech Detection with Transformers</h3>
+            <p class="paper-authors">Gabriel Assis, Annie Amorim, Jonnathan Carvalho, <b>Daniel de Oliveira</b>, Daniela Vianna, Aline Paes</p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>LatinX in AI Workshop at NAACL 2024 · <a class="paper-doi" href="https://doi.org/10.52591/lxai202406212" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
           </div>
         </li>
-        <li class="paper-entry" data-year="2024">
+        <li class="paper-entry" data-year="2024" data-type="conference">
           <span class="paper-year">2024</span>
           <div>
-            <h3>AkôFlow: um Middleware para Execução de Workflows Científicos em Múltiplos Ambientes Conteinerizados</h3>
-            <p class="paper-authors">Wesley Ferreira, Liliane N. O. Kunstmann, Aline Paes, Marcos Bedo, <b>Daniel de Oliveira</b></p>
-            <p class="paper-venue">SBBD 2024: 27-39</p>
+            <h3>From Tracking Lineage to Enhancing Data Quality and Auditing: Adding Provenance Support to Data Warehouses with ProvETL</h3>
+            <p class="paper-authors">Matheus Vieira, Thiago de Oliveira, Leandro Cicco, <b>Daniel de Oliveira</b>, Marcos Bedo</p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>26th International Conference on Enterprise Information Systems, 2024, p. 313 · <a class="paper-doi" href="https://doi.org/10.5220/0012634500003690" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
           </div>
         </li>
-        <li class="paper-entry" data-year="2024">
+        <li class="paper-entry" data-year="2024" data-type="conference">
           <span class="paper-year">2024</span>
           <div>
-            <h3>Otimização de Parâmetros em Aplicações de Big Data Baseadas em Múltiplos Frameworks</h3>
-            <p class="paper-authors">Bruna de Mello Almeida, Yuri Frota, <b>Daniel de Oliveira</b></p>
-            <p class="paper-venue">SBBD 2024: 418-430</p>
+            <h3>ImageLogViewer: An Open-Source Solution for Exploring Images from Micro-Resistivity and Ultrasonic Boreholes</h3>
+            <p class="paper-authors">R. Piva, M. A. Cruz, P. Braga, R. Dias, P. Siqueira, W. A. Trevizan, C. M. Jesus, A. M. Souza, R. S. Monteiro, L. A. F. Fernandes, F. C. Bernardini, E. P. M. Sousa, <b>Daniel de Oliveira</b>, M. V. N. Bedo</p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>Simpósio Brasileiro de Banco de Dados 2024 (Anais Estendidos) · <a class="paper-doi" href="https://doi.org/10.5753/sbbd_estendido.2024.241021" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
           </div>
         </li>
-        <li class="paper-entry" data-year="2024">
+        <li class="paper-entry" data-year="2024" data-type="conference">
+          <span class="paper-year">2024</span>
+          <div>
+            <h3>Multiple Voices, Greater Power: A Strategy for Combining Language Models to Combat Hate Speech</h3>
+            <p class="paper-authors">A. V. Amorim, G. Assis, <b>Daniel de Oliveira</b>, A. Paes</p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>Symposium on Knowledge Discovery, Mining and Learning (KDMiLe), 2024</p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2024" data-type="conference">
+          <span class="paper-year">2024</span>
+          <div>
+            <h3>Otimização Automática de Parâmetros em Aplicações de Big Data Baseadas em Múltiplos Frameworks</h3>
+            <p class="paper-authors">B. Mello, Y. Frota, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>XXXIX Simpósio Brasileiro de Banco de Dados (SBBD), 2024 · <a class="paper-doi" href="https://doi.org/10.5753/sbbd.2024.240405" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2024" data-type="conference">
+          <span class="paper-year">2024</span>
+          <div>
+            <h3>Previsão de demanda de água potável em Cidades Inteligentes por meio do algoritmo de modelagem de séries temporais PROPHET</h3>
+            <p class="paper-authors">T. Barreto, <b>Daniel de Oliveira</b>, F. C. Bernardini</p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>12ª Workshop de Computação Aplicada em Governo Eletrônico (CSBC 2024 - WCGE 2024) · <a class="paper-doi" href="https://doi.org/10.5753/wcge.2024.3092" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2024" data-type="conference">
           <span class="paper-year">2024</span>
           <div>
             <h3>Scientific Workflow Deployment: Container Provenance in High-Performance Computing</h3>
-            <p class="paper-authors">Liliane N. O. Kunstmann, Débora B. Pina, <b>Daniel de Oliveira</b>, Marta Mattoso</p>
-            <p class="paper-venue">SBBD 2024: 457-470</p>
+            <p class="paper-authors">L. Neves, D. Pina, <b>Daniel de Oliveira</b>, M. Mattoso</p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>XXXIX Simpósio Brasileiro de Banco de Dados (SBBD), 2024 · <a class="paper-doi" href="https://doi.org/10.5753/sbbd.2024.240194" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
           </div>
         </li>
-        <li class="paper-entry" data-year="2024">
+        <li class="paper-entry" data-year="2024" data-type="conference">
           <span class="paper-year">2024</span>
           <div>
             <h3>Uma Heurística para a Execução de Workflows com Restrições de Confidencialidade em Ambientes Conteinerizados</h3>
-            <p class="paper-authors">Rodrigo A. P. Silva, Wesley Ferreira, Esther Pacitti, Yuri Frota, <b>Daniel de Oliveira</b></p>
-            <p class="paper-venue">SBBD 2024: 536-548</p>
+            <p class="paper-authors">R. A. P. Silva, W. Ferreira, E. Pacitti, Y. Frota, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>XXXIX Simpósio Brasileiro de Banco de Dados (SBBD), 2024 · <a class="paper-doi" href="https://doi.org/10.5753/sbbd.2024.240418" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
           </div>
         </li>
-        <li class="paper-entry" data-year="2024">
+        <li class="paper-entry" data-year="2024" data-type="conference">
+          <span class="paper-year">2024</span>
+          <div>
+            <h3>Urban Computing for Climate and Environmental Justice: Early Perspectives from Two Research Initiatives</h3>
+            <p class="paper-authors">C. Veiga, A. Sharma, <b>Daniel de Oliveira</b>, M. Lage, F. M. N. Miranda</p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>IEEE VIS 2024 Workshop on Visualization for Climate Action and Sustainability</p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2024" data-type="preprint">
           <span class="paper-year">2024</span>
           <div>
             <h3>ProvDeploy: Provenance-oriented Containerization of High Performance Computing Scientific Workflows</h3>
             <p class="paper-authors">Liliane N. O. Kunstmann, Débora B. Pina, <b>Daniel de Oliveira</b>, Marta Mattoso</p>
-            <p class="paper-venue">CoRR abs/2403.15324 (2024)</p>
+            <p class="paper-venue"><span class="paper-type">Preprint</span>arXiv preprint (CoRR abs/2403.15324), 2024 · <a class="paper-doi" href="https://arxiv.org/abs/2403.15324" target="_blank" rel="noreferrer">arXiv <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
           </div>
         </li>
-        <li class="paper-entry" data-year="2024">
-          <span class="paper-year">2024</span>
-          <div>
-            <h3>Curio: A Dataflow-Based Framework for Collaborative Urban Visual Analytics</h3>
-            <p class="paper-authors">Gustavo Moreira, Maryam Hosseini, Carolina Veiga Ferreira de Souza, Lucas Alexandre, Nicola Colaninno, <b>Daniel de Oliveira</b>, Nivan Ferreira, Marcos Lage, Fabio Miranda</p>
-            <p class="paper-venue">CoRR abs/2408.06139 (2024)</p>
-          </div>
-        </li>
-        <li class="paper-entry" data-year="2024">
-          <span class="paper-year">2024</span>
-          <div>
-            <h3>Urban Computing for Climate and Environmental Justice: Early Perspectives From Two Research Initiatives</h3>
-            <p class="paper-authors">Carolina Veiga Ferreira de Souza, Ashish Sharma, <b>Daniel de Oliveira</b>, Marcos Lage, Fabio Miranda</p>
-            <p class="paper-venue">CoRR abs/2410.04318 (2024)</p>
-          </div>
-        </li>
-        <li class="paper-entry" data-year="2024">
+        <li class="paper-entry" data-year="2024" data-type="preprint">
           <span class="paper-year">2024</span>
           <div>
             <h3>Workflows Community Summit 2024: Future Trends and Challenges in Scientific Workflows</h3>
             <p class="paper-authors">Rafael Ferreira da Silva et al., <b>Daniel de Oliveira</b></p>
-            <p class="paper-venue">CoRR abs/2410.14943 (2024)</p>
+            <p class="paper-venue"><span class="paper-type">Preprint</span>Technical report (CoRR abs/2410.14943), 2024 · <a class="paper-doi" href="https://arxiv.org/abs/2410.14943" target="_blank" rel="noreferrer">arXiv <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
           </div>
         </li>
-        <li class="paper-entry" data-year="2023">
-          <span class="paper-year">2023</span>
-          <div>
-            <h3>Optimizing computational costs of Spark for SARS-CoV-2 sequences comparisons on a commercial cloud</h3>
-            <p class="paper-authors">Alan L. Nunes, Alba C. M. A. Melo, Claude Tadonki, Cristina Boeres, <b>Daniel de Oliveira</b>, Lúcia Maria de Assumpção Drummond</p>
-            <p class="paper-venue">Concurr. Comput. Pract. Exp. 35(18) (2023)</p>
-          </div>
-        </li>
-        <li class="paper-entry" data-year="2023">
+        <li class="paper-entry" data-year="2023" data-type="journal">
           <span class="paper-year">2023</span>
           <div>
             <h3>AIS-based maritime anomaly traffic detection: A review</h3>
-            <p class="paper-authors">Claudio V. Ribeiro, Aline Paes, <b>Daniel de Oliveira</b></p>
-            <p class="paper-venue">Expert Syst. Appl. 231: 120561 (2023)</p>
+            <p class="paper-authors">C. Ribeiro, A. Paes, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Journal</span>Expert Systems with Applications, v. 231, p. 120561, 2023 · <a class="paper-doi" href="https://doi.org/10.1016/j.eswa.2023.120561" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
           </div>
         </li>
-        <li class="paper-entry" data-year="2023">
+        <li class="paper-entry" data-year="2023" data-type="journal">
           <span class="paper-year">2023</span>
           <div>
-            <h3>Pushing diversity into higher dimensions: The LID effect on diversified similarity searching</h3>
-            <p class="paper-authors">Daniel L. Jasbick, Lúcio F. D. Santos, Paulo M. Azevedo-Marques, Agma J. M. Traina, <b>Daniel de Oliveira</b>, Marcos V. N. Bedo</p>
-            <p class="paper-venue">Inf. Syst. 114: 102166 (2023)</p>
+            <h3>Defining Routes for Emergency Response from Climate Events: a Data-oriented Approach</h3>
+            <p class="paper-authors">L. F. Oliveira, Y. Frota, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Journal</span>IEEE Latin America Transactions, v. 21, p. 1064-1072, 2023 · <a class="paper-doi" href="https://doi.org/10.1109/TLA.2023.10255445" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
           </div>
         </li>
-        <li class="paper-entry" data-year="2023">
+        <li class="paper-entry" data-year="2023" data-type="journal">
           <span class="paper-year">2023</span>
           <div>
             <h3>Hurricane: a Dataflow-oriented Data Service for Smart Cities Applications</h3>
-            <p class="paper-authors">Maicon Banni, Maria Luiza Furtuozo Falci, Isabel Rosseti, <b>Daniel de Oliveira</b></p>
-            <p class="paper-venue">J. Inf. Data Manag. 14(1) (2023)</p>
+            <p class="paper-authors">M. Banni, M. L. F. Falci, I. Rosseti, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Journal</span>Journal of Information and Data Management (JIDM), v. 14, p. 39-51, 2023 · <a class="paper-doi" href="https://doi.org/10.5753/jidm.2023.3189" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
           </div>
         </li>
-        <li class="paper-entry" data-year="2023">
+        <li class="paper-entry" data-year="2023" data-type="journal">
           <span class="paper-year">2023</span>
           <div>
-            <h3>Life Science Workflow Services (LifeSWS): Motivations and Architecture</h3>
-            <p class="paper-authors">Reza Akbarinia, Christophe Botella, Alexis Joly, Florent Masseglia, Marta Mattoso, Eduardo S. Ogasawara, <b>Daniel de Oliveira</b>, Esther Pacitti, Fábio Porto, Christophe Pradal, Dennis E. Shasha, Patrick Valduriez</p>
-            <p class="paper-venue">Trans. Large Scale Data Knowl. Centered Syst. 55: 1-24 (2023)</p>
+            <h3>Optimizing computational costs of Spark for SARS-CoV-2 sequences comparisons on a commercial cloud</h3>
+            <p class="paper-authors">A. L. Nunes, A. C. M. A. Melo, C. Tadonki, C. Boeres, <b>Daniel de Oliveira</b>, L. M. A. Drummond</p>
+            <p class="paper-venue"><span class="paper-type">Journal</span>Concurrency and Computation: Practice and Experience, v. 35, p. e7678, 2023 · <a class="paper-doi" href="https://doi.org/10.1002/cpe.7678" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
           </div>
         </li>
-        <li class="paper-entry" data-year="2023">
+        <li class="paper-entry" data-year="2023" data-type="journal">
           <span class="paper-year">2023</span>
           <div>
-            <h3>Provenance-Based Dynamic Fine-Tuning of Cross-Silo Federated Learning</h3>
-            <p class="paper-authors">Camila R. Lopes, Alan L. Nunes, Cristina Boeres, Lúcia M. A. Drummond, <b>Daniel de Oliveira</b></p>
-            <p class="paper-venue">CARLA 2023: 113-127</p>
+            <h3>ORBITER: A Lightweight Framework for Automatic Deployment of Big Data Applications on Serverless Architectures</h3>
+            <p class="paper-authors">J. Loureiro, J. M. S. Monteiro Filho, M. V. N. Bedo, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Journal</span>Journal of Information and Data Management (JIDM), v. 14, p. 110, 2023 · <a class="paper-doi" href="https://doi.org/10.5753/jidm.2023.3233" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
           </div>
         </li>
-        <li class="paper-entry" data-year="2023">
+        <li class="paper-entry" data-year="2023" data-type="journal">
           <span class="paper-year">2023</span>
           <div>
-            <h3>NewsCollab: Fostering Data-driven Journalism with Crowdsourcing</h3>
-            <p class="paper-authors">Ygor Rolim, Danielly Alves, Flávia Clemente, <b>Daniel de Oliveira</b></p>
-            <p class="paper-venue">CSCWD 2023: 1008-1013</p>
+            <h3>Pushing diversity into higher dimensions: The LID effect on diversified similarity searching</h3>
+            <p class="paper-authors">D. Jasbick, Lucio F. D. Santos, P. M. Azevedo-Marques, A. Traina, <b>Daniel de Oliveira</b>, M. V. N. Bedo</p>
+            <p class="paper-venue"><span class="paper-type">Journal</span>Information Systems, v. 114, p. 102166, 2023 · <a class="paper-doi" href="https://doi.org/10.1016/j.is.2023.102166" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
           </div>
         </li>
-        <li class="paper-entry" data-year="2023">
+        <li class="paper-entry" data-year="2023" data-type="conference">
           <span class="paper-year">2023</span>
           <div>
-            <h3>Adding Result Diversification to kNN-Based Joins in a Map-Reduce Framework</h3>
-            <p class="paper-authors">Vinícius Souza, Luiz Olmes Carvalho, <b>Daniel de Oliveira</b>, Marcos V. N. Bedo, Lúcio F. D. Santos</p>
-            <p class="paper-venue">DEXA (1) 2023: 68-83</p>
+            <h3>Adding result diversification to kNN-based joins in a Map-Reduce framework</h3>
+            <p class="paper-authors">V. Souza, L. Carvalho, <b>Daniel de Oliveira</b>, M. V. N. Bedo, Lucio F. D. Santos</p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>34th International Conference on Database and Expert Systems Applications (DEXA 2023)</p>
           </div>
         </li>
-        <li class="paper-entry" data-year="2023">
+        <li class="paper-entry" data-year="2023" data-type="conference">
           <span class="paper-year">2023</span>
           <div>
-            <h3>PINNProv: Provenance for Physics-Informed Neural Networks</h3>
-            <p class="paper-authors">Lyncoln S. de Oliveira, Liliane N. O. Kunstmann, Débora B. Pina, <b>Daniel de Oliveira</b>, Marta Mattoso</p>
-            <p class="paper-venue">SBAC-PADW 2023: 16-23</p>
+            <h3>ALTES: uma Ferramenta de Rotulação Automática de Tópicos por meio de Fontes Externas</h3>
+            <p class="paper-authors">Annie Amorim, Nils Murrugarra-Llerena, Vítor Silva, <b>Daniel de Oliveira</b>, Aline Paes</p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>XXXVIII Simpósio Brasileiro de Banco de Dados (SBBD 2023) (Anais Estendidos), p. 120 · <a class="paper-doi" href="https://doi.org/10.5753/sbbd_estendido.2023.233252" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
           </div>
         </li>
-        <li class="paper-entry" data-year="2023">
+        <li class="paper-entry" data-year="2023" data-type="conference">
+          <span class="paper-year">2023</span>
+          <div>
+            <h3>Buscas por similaridade com diversificação de resultados apoiadas por índices métricos</h3>
+            <p class="paper-authors">Daniel L. Jasbick, <b>Daniel de Oliveira</b>, Marcos V. N. Bedo</p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>XXXVIII Simpósio Brasileiro de Banco de Dados (SBBD 2023) (Anais Estendidos), p. 198 · <a class="paper-doi" href="https://doi.org/10.5753/sbbd_estendido.2023.231573" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2023" data-type="conference">
+          <span class="paper-year">2023</span>
+          <div>
+            <h3>Deep Learning Provenance Data Integration: a Practical Approach</h3>
+            <p class="paper-authors">D. Pina, A. Chapman, <b>Daniel de Oliveira</b>, M. Mattoso</p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>9th International Provenance and Annotation Workshop (IPAW), 2023 · <a class="paper-doi" href="https://doi.org/10.1145/3543873.3587561" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2023" data-type="conference">
+          <span class="paper-year">2023</span>
+          <div>
+            <h3>Flower-PROV: Captura Distribuída de Dados de Proveniência em Experimentos de Aprendizado Federado</h3>
+            <p class="paper-authors">Camila Lopes, Alan L. Nunes, Cristina Boeres, Lúcia M. A. Drummond, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>XXXVIII Simpósio Brasileiro de Banco de Dados (SBBD 2023) (Anais Estendidos), p. 90 · <a class="paper-doi" href="https://doi.org/10.5753/sbbd_estendido.2023.233337" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2023" data-type="conference">
+          <span class="paper-year">2023</span>
+          <div>
+            <h3>GraspCC-LB: Dimensionamento de Recursos para Execução de Workflows em Ambientes de Computação de Alto Desempenho</h3>
+            <p class="paper-authors">L. Alvarenga, Y. Frota, <b>Daniel de Oliveira</b>, R. Coutinho</p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>XXIV Simpósio em Sistemas Computacionais de Alto Desempenho (WSCAD 2023) · <a class="paper-doi" href="https://doi.org/10.5753/wscad.2023.235644" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2023" data-type="conference">
+          <span class="paper-year">2023</span>
+          <div>
+            <h3>INSTRUCTOR: uma Ferramenta para Análise de Trajetórias Anômalas de Navios por Meio de Algoritmos de Agrupamento</h3>
+            <p class="paper-authors">Cláudio V. Ribeiro, Aline Paes, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>XXXVIII Simpósio Brasileiro de Banco de Dados (SBBD 2023) (Anais Estendidos), p. 84 · <a class="paper-doi" href="https://doi.org/10.5753/sbbd_estendido.2023.233222" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2023" data-type="conference">
+          <span class="paper-year">2023</span>
+          <div>
+            <h3>Keep Calm, it is an Emergency! Definição de Rotas para Atendimentos de Emergência Ocasionados por Eventos Climáticos</h3>
+            <p class="paper-authors">Luis Felipe Oliveira, Yuri Abitbol Frota, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>Simpósio Brasileiro de Pesquisa Operacional (SBPO 2023) · <a class="paper-doi" href="https://doi.org/10.59254/sbpo-2023-175059" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2023" data-type="conference">
+          <span class="paper-year">2023</span>
+          <div>
+            <h3>LHTR.br: em Busca de um Conjunto Anotado de Textos Manuscritos em Português</h3>
+            <p class="paper-authors">Gabriel Henrique Coelho da Silva, <b>Daniel de Oliveira</b>, Isabel Rosseti, Aline Paes</p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>V Dataset Showcase Workshop (DSW 2023), p. 13 · <a class="paper-doi" href="https://doi.org/10.5753/dsw.2023.233618" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2023" data-type="conference">
           <span class="paper-year">2023</span>
           <div>
             <h3>MAESTRO: Uma Abordagem para a Composição e Análise de Workflows Baseados em Scripts por Meio de Ontologias</h3>
             <p class="paper-authors">Luiz Gustavo Dias, Bruno Lopes, <b>Daniel de Oliveira</b></p>
-            <p class="paper-venue">SBBD 2023: 256-268</p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>XXXVIII Simpósio Brasileiro de Banco de Dados (SBBD 2023), p. 256 · <a class="paper-doi" href="https://doi.org/10.5753/sbbd.2023.232456" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
           </div>
         </li>
-        <li class="paper-entry" data-year="2023">
+        <li class="paper-entry" data-year="2023" data-type="conference">
+          <span class="paper-year">2023</span>
+          <div>
+            <h3>NewsCollab: Fostering Data-driven Journalism with Crowdsourcing</h3>
+            <p class="paper-authors">Y. Rolim, D. Alves, F. C. Souza, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>2023 IEEE 26th International Conference on Computer Supported Cooperative Work in Design (CSCWD) · <a class="paper-doi" href="https://doi.org/10.1109/CSCWD57460.2023.10152683" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2023" data-type="conference">
+          <span class="paper-year">2023</span>
+          <div>
+            <h3>NMFSt.P: um Notebook para Identificação em Paralelo de Subárvores Frequentes em Conjuntos de Árvores Filogenéticas</h3>
+            <p class="paper-authors">C. Ferrari, J. V. Moraes, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>XVII Brazilian e-Science Workshop (BreSci 2023) · <a class="paper-doi" href="https://doi.org/10.5753/bresci.2023.234110" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2023" data-type="conference">
+          <span class="paper-year">2023</span>
+          <div>
+            <h3>PANDORA: Uma Plataforma Colaborativa para Transcrição Semiautomática de Boletins de Ocorrência Manuscritos</h3>
+            <p class="paper-authors">W. Santos, G. H. Coelho, A. Paes, I. Rosseti, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>XVIII Simpósio Brasileiro de Sistemas Colaborativos, 2023 · <a class="paper-doi" href="https://doi.org/10.5753/sbsc.2023.229066" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2023" data-type="conference">
+          <span class="paper-year">2023</span>
+          <div>
+            <h3>PINNProv: Provenance for Physics-Informed Neural Networks</h3>
+            <p class="paper-authors">Lyncoln S. de Oliveira, Liliane Kunstmann, Débora Pina, <b>Daniel de Oliveira</b>, Marta Mattoso</p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>2023 International Symposium on Computer Architecture and High Performance Computing Workshops (SBAC-PADW), p. 16 · <a class="paper-doi" href="https://doi.org/10.1109/SBAC-PADW60351.2023.00013" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2023" data-type="conference">
+          <span class="paper-year">2023</span>
+          <div>
+            <h3>Pluv-Web: um Gateway Científico Orientado a Dados para Análise e Monitoramento de Chuvas na Cidade de Niterói</h3>
+            <p class="paper-authors">Fabio Victorino, Annie Amorim, Kaio Pereira, Gabriel Assis, Arthur Poustka, Felipe Oliveira, Yuri Frota, Andressa Nemirovsky, Nathalia Moura, Aline Paes, Marcos Lage, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>XXXVIII Simpósio Brasileiro de Banco de Dados (SBBD 2023) (Anais Estendidos), p. 108 · <a class="paper-doi" href="https://doi.org/10.5753/sbbd_estendido.2023.233224" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2023" data-type="conference">
+          <span class="paper-year">2023</span>
+          <div>
+            <h3>Provenance-based Dynamic Fine-Tuning of Cross-Silo Federated Learning</h3>
+            <p class="paper-authors">C. Lopes, A. L. Nunes, C. Boeres, L. M. A. Drummond, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>Latin America High Performance Computing Conference (CARLA 2023)</p>
+          </div>
+        </li>
+        <li class="paper-entry" data-year="2023" data-type="conference">
           <span class="paper-year">2023</span>
           <div>
             <h3>Uso de Grafos de Proveniência para Análise Temporal de Uso do Solo em Centros Urbanos: uma Abordagem Prática</h3>
-            <p class="paper-authors">Raffael M. Paranhos, Marcos Lage, <b>Daniel de Oliveira</b></p>
-            <p class="paper-venue">SBBD 2023: 457-462</p>
+            <p class="paper-authors">Raffael Paranhos, Marcos Lage, <b>Daniel de Oliveira</b></p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>XXXVIII Simpósio Brasileiro de Banco de Dados (SBBD 2023), p. 457 · <a class="paper-doi" href="https://doi.org/10.5753/sbbd.2023.233061" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
           </div>
         </li>
-        <li class="paper-entry" data-year="2023">
+        <li class="paper-entry" data-year="2023" data-type="conference">
           <span class="paper-year">2023</span>
           <div>
             <h3>Visual Analytics Using Heterogeneous Urban Data</h3>
             <p class="paper-authors">Sandro Bonadia, Rogério Gama, <b>Daniel de Oliveira</b>, Fabio Miranda, Marcos Lage</p>
-            <p class="paper-venue">SIBGRAPI 2023: 25-30</p>
+            <p class="paper-venue"><span class="paper-type">Conference</span>2023 36th SIBGRAPI Conference on Graphics, Patterns and Images (SIBGRAPI) · <a class="paper-doi" href="https://doi.org/10.1109/SIBGRAPI59091.2023.10347156" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
           </div>
         </li>
-        <li class="paper-entry" data-year="2023">
+        <li class="paper-entry" data-year="2023" data-type="chapter">
           <span class="paper-year">2023</span>
           <div>
-            <h3>Deep Learning Provenance Data Integration: a Practical Approach</h3>
-            <p class="paper-authors">Débora B. Pina, Adriane Chapman, <b>Daniel de Oliveira</b>, Marta Mattoso</p>
-            <p class="paper-venue">WWW (Companion Volume) 2023: 1542-1550</p>
-          </div>
-        </li>
-        <li class="paper-entry" data-year="2023">
-          <span class="paper-year">2023</span>
-          <div>
-            <h3>Datasets for Portuguese Legal Semantic Textual Similarity: Comparing weak supervision and an annotation process approaches</h3>
-            <p class="paper-authors">Daniel da Silva Junior, Paulo Roberto dos S. Corval, Aline Paes, <b>Daniel de Oliveira</b></p>
-            <p class="paper-venue">CoRR abs/2306.00007 (2023)</p>
-          </div>
-        </li>
-        <li class="paper-entry" data-year="2023">
-          <span class="paper-year">2023</span>
-          <div>
-            <h3>ProWis: A Visual Approach for Building, Managing, and Analyzing Weather Simulation Ensembles at Runtime</h3>
-            <p class="paper-authors">Carolina Veiga Ferreira de Souza, Suzanna Maria Bonnet, <b>Daniel de Oliveira</b>, Márcio Cataldi, Fabio Miranda, Marcos Lage</p>
-            <p class="paper-venue">CoRR abs/2308.05019 (2023)</p>
+            <h3>Life Science Workflow Services (LifeSWS): Motivations and Architecture</h3>
+            <p class="paper-authors">Reza Akbarinia, Christophe Botella, Alexis Joly, Florent Masseglia, Marta Mattoso, Eduardo Ogasawara, <b>Daniel de Oliveira</b>, Esther Pacitti, Fabio Porto, Christophe Pradal, Dennis Shasha, Patrick Valduriez</p>
+            <p class="paper-venue"><span class="paper-type">Book chapter</span>Transactions on Large-Scale Data- and Knowledge-Centered Systems LV, LNCS (Springer), p. 1-24, 2023 · <a class="paper-doi" href="https://doi.org/10.1007/978-3-662-68100-8_1" target="_blank" rel="noreferrer">DOI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p>
           </div>
         </li>
       </ol>
-      <p class="directory-note">Older publications are listed on <a href="https://dblp.org/pid/68/7553-1.html" target="_blank" rel="noreferrer">DBLP</a> and <a href="https://scholar.google.com/citations?user=T_YePXEAAAAJ" target="_blank" rel="noreferrer">Google Scholar</a>.</p>
+      <p class="directory-note">Journal articles, accepted articles, full conference papers and book chapters since 2023, following my <a href="https://lattes.cnpq.br/0743793296062293" target="_blank" rel="noreferrer">Lattes CV</a> (last updated December 2026). Older publications are listed on <a href="https://lattes.cnpq.br/0743793296062293" target="_blank" rel="noreferrer">Lattes</a>, <a href="https://dblp.org/pid/68/7553-1.html" target="_blank" rel="noreferrer">DBLP</a> and <a href="https://scholar.google.com/citations?user=T_YePXEAAAAJ" target="_blank" rel="noreferrer">Google Scholar</a>.</p>
     </section>
   </main>
 

@@ -113,14 +113,14 @@
     }
 
     .publication-preview[data-award="honorable"] {
-      --award-accent: #5c9fd1;
+      --award-accent: #a7bacb;
       border-color: var(--award-accent);
-      box-shadow: 0 0 0 1px var(--award-accent), 0 10px 28px rgba(22, 111, 168, .18);
+      box-shadow: 0 0 0 1px var(--award-accent), 0 10px 28px rgba(16, 43, 71, .10);
     }
     .publication-preview[data-award="honorable"]::before {
       content: "Honorable Mention";
-      color: #0e4a73; background-color: #e9f3fb; border-color: var(--award-accent);
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23166fa8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526'/%3E%3Ccircle cx='12' cy='8' r='6'/%3E%3C/svg%3E");
+      color: #2f4a63; background-color: #f2f6f9; border-color: var(--award-accent);
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23587891' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526'/%3E%3Ccircle cx='12' cy='8' r='6'/%3E%3C/svg%3E");
     }
 
     /* Same badge, smaller, next to the title in the full list */
@@ -138,8 +138,8 @@
     }
     .paper-entry[data-award="honorable"] h3::after {
       content: "Honorable Mention";
-      color: #0e4a73; background-color: #e9f3fb; border-color: #5c9fd1;
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23166fa8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526'/%3E%3Ccircle cx='12' cy='8' r='6'/%3E%3C/svg%3E");
+      color: #2f4a63; background-color: #f2f6f9; border-color: #a7bacb;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23587891' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526'/%3E%3Ccircle cx='12' cy='8' r='6'/%3E%3C/svg%3E");
     }
   </style>
 </head>
@@ -202,6 +202,17 @@
         </div>
       </div>
       <div class="publication-grid">
+         <article class="publication-preview" data-award="honorable">
+          <img class="publication-cover" src="arquivos/valescasbbd.png" alt="" loading="lazy">
+          <div class="publication-preview-content">
+            <div class="kicker">2024</div>
+            <h3>Uma Abordagem Orientada a Dados de Proveniência para Rastreabilidade de Workflows Agênticos</h3>
+            <p>Valesca Moura, Sandro Fiorini, <b>Daniel de Oliveira</b></p>
+            <p><i>Brazilian Symposium on Databases 2026</i></p>
+            <div class="avatar-stack"><img src="arquivos/valesca.jpeg" alt="" loading="lazy"><img src="arquivos/Daniel.jpeg" alt="" loading="lazy"></div>
+            <a class="publication-read" href="https://www.computer.org/csdl/journal/tg/2024/01/10290915/1RtZzTSFaqk" target="_blank" rel="noreferrer">Read paper <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+          </div>
+        </article>
         <article class="publication-preview">
           <img class="publication-cover" src="arquivos/general.png" alt="" loading="lazy">
           <div class="publication-preview-content">

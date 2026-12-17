@@ -12,7 +12,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Software - Daniel de Oliveira</title>
   <meta name="description" content="Open-source software developed by the UFFeScience Research Group at the Institute of Computing, Universidade Federal Fluminense">
-  <meta name="keywords" content="Software, Open Source, UFFeScience, AkôFlow, Scientific Workflows, Provenance, UFF, IC-UFF">
+  <meta name="keywords" content="Software, Open Source, UFFeScience, AkôFlow, Workflows Community Initiative, Scientific Workflows, Provenance, UFF, IC-UFF">
   <link rel="icon" href="arquivos/uff.png">
   <link rel="stylesheet" href="assets/site.css">
   <script src="assets/site.js" defer></script>
@@ -100,6 +100,24 @@
     .tool-card .publication-read a:hover { color: var(--ink); }
     .ecosystem-list .paper-year { font-size: 11px; }
     .ecosystem-list h3 a:hover { color: var(--blue); }
+    /* Workflows Community Initiative listing badge (AkôFlow) */
+    .wci-badge {
+      display: flex; align-items: center; gap: 8px;
+      width: fit-content; max-width: 100%;
+      margin: 0 0 16px; padding: 7px 12px 7px 9px;
+      font-size: 12px; font-weight: 500; line-height: 1.35;
+      color: var(--blue); text-decoration: none;
+      background: #fff;
+      background: color-mix(in srgb, var(--blue) 7%, #fff);
+      border: 1px solid var(--line); border-radius: 999px;
+      transition: border-color .18s ease;
+    }
+    .wci-badge strong { font-weight: 600; }
+    .wci-badge .icon { width: 16px; height: 16px; flex: none; }
+    .wci-badge .icon:last-child { width: 13px; height: 13px; }
+    .wci-badge:hover, .wci-badge:focus-visible { border-color: var(--blue); }
+    @media (max-width: 700px) { .wci-badge { border-radius: 12px; align-items: flex-start; } }
+    @media (prefers-reduced-motion: reduce) { .wci-badge { transition: none; } }
   </style>
 </head>
 <body>
@@ -177,6 +195,11 @@
         <div>
           <h3>Run scientific workflows anywhere</h3>
           <p class="tagline">Go · open-source workflow engine</p>
+          <a class="wci-badge" href="https://workflows.community/systems/akoflow/" target="_blank" rel="noreferrer">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="m9 12 2 2 4-4"/></svg>
+            <span>Listed in the <strong>Workflows Community Initiative</strong> catalog of workflow systems</span>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+          </a>
           <p>AkôFlow orchestrates container-based scientific workflows across heterogeneous environments: Kubernetes clusters on AWS, Google Cloud, and Azure, Singularity on HPC systems, and the SDumont supercomputer at LNCC. It schedules each activity in its own container, scales them in parallel, and captures provenance data natively.</p>
           <p>It began as an undergraduate final project and is now the group's most widely used tool. It won the Best Demo Award at SBBD 2025.</p>
           <div class="intro-actions">

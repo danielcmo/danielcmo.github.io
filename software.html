@@ -145,6 +145,19 @@
     .tool-card .publication-read .repo-stats { margin-left: auto; }
     .featured-tool .tagline { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; }
     .ecosystem-list .repo-stats { margin-top: 6px; }
+    /* Project status label (projects that are no longer active) */
+    .tool-card .kicker { flex-wrap: wrap; }
+    .tool-card .kicker .project-status { margin: -2px 0 -2px auto; }
+    .project-status {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 1px 8px; border: 1px solid var(--line); border-radius: 999px;
+      background: #fff;
+      font-size: 10px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase;
+      line-height: 1.4; color: #5f6b76; white-space: nowrap;
+    }
+    .project-status::before {
+      content: ""; width: 6px; height: 6px; border-radius: 50%; background: #9aa3ad; flex: none;
+    }
   </style>
 </head>
 <body>
@@ -249,7 +262,7 @@
       <div class="publication-grid">
         <article class="publication-preview tool-card">
           <div class="publication-preview-content">
-            <div class="kicker"><span></span>Java · Cloud workflows</div>
+            <div class="kicker"><span></span>Java · Cloud workflows<span class="project-status">Not active</span></div>
             <h3><a href="https://github.com/UFFeScience/SciCumulus" target="_blank" rel="noreferrer">SciCumulus</a></h3>
             <p>Workflow engine for running parameter-sweep experiments on distributed and cloud resources. This repository is a full architectural refactoring of the original UFF system, keeping its execution semantics with a modular, testable codebase.</p>
             <div class="publication-read">
@@ -284,7 +297,7 @@
         </article>
         <article class="publication-preview tool-card">
           <div class="publication-preview-content">
-            <div class="kicker"><span></span>Java · Spring Boot</div>
+            <div class="kicker"><span></span>Java · Spring Boot<span class="project-status">Not active</span></div>
             <h3><a href="https://github.com/UFFeScience/Phenomanager" target="_blank" rel="noreferrer">PhenoManager</a></h3>
             <p>REST API and worker service for managing computational experiments and their executions (workflows, executables, commands, and web services) on cloud and cluster environments.</p>
             <div class="publication-read">
